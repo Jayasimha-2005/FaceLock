@@ -1,0 +1,44 @@
+## Git ignore for FaceLock project
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editor directories and files
+.vscode/
+*.sublime-workspace
+*.sublime-project
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test / cache
+.pytest_cache/
+pip-wheel-metadata/
+*.egg-info/
+
+# Logs
+*.log
+access.log
+
+# Database / local storage
+*.sqlite3
+*.db
+
+# Sensitive or large runtime/generated content
+# Do NOT commit biometric data or encryption keys.
+facelock/models/enc_key.key
+facelock/models/encodings.enc
+facelock/data/
+
+# Optional: ignore IDE-specific files from Windows
+.idea/
